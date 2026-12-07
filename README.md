@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=wow-addon-quickinvite)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=wow-addon-quickinvite)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=wow-addon-quickinvite)
 <!-- links:end -->
 
 A World of Warcraft addon that automatically invites nearby players within a configurable level range. Perfect for quickly forming groups while questing or grinding.
@@ -38,6 +39,8 @@ A World of Warcraft addon that automatically invites nearby players within a con
 1. Download the latest release
 2. Extract to `World of Warcraft\_classic_era_\Interface\AddOns\`
 3. Restart WoW or `/reload`
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=wow-addon-quickinvite).
 
 ## Usage
 
